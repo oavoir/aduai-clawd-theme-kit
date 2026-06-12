@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "name": "Poodle",
+  "author": "ADU (Blaire)",
+  "version": "1.0.0",
+  "description": "크림 갈색 토이푸들 데스크탑 마스코트 — ADU",
+  "license": "MIT",
+
+  "viewBox": { "x": 0, "y": 0, "width": 512, "height": 512 },
+
+  "layout": {
+    "contentBox": { "x": 21, "y": 66, "width": 470, "height": 430 },
+    "centerX": 256,
+    "baselineY": 496,
+    "visibleHeightRatio": 0.78,
+    "baselineBottomRatio": 0.05
+  },
+
+  "eyeTracking": { "enabled": false },
+
+  "states": {
+    "idle":         ["poodle-idle.apng"],
+    "thinking":     ["poodle-thinking.apng"],
+    "working":      ["poodle-working.apng"],
+    "error":        ["poodle-error.apng"],
+    "attention":    ["poodle-happy.apng"],
+    "notification": ["poodle-notification.apng"],
+    "sleeping":     ["poodle-sleeping.apng"],
+    "waking":       ["poodle-waking.apng"]
+  },
+
+  "timings": {
+    "mouseIdleTimeout": 20000,
+    "mouseSleepTimeout": 60000
+  },
+
+  "hitBoxes": {
+    "default":  { "x": 120, "y": 130, "w": 280, "h": 340 },
+    "sleeping": { "x": 70,  "y": 250, "w": 380, "h": 200 }
+  },
+  "sleepingHitboxFiles": ["poodle-sleeping.apng"],
+
+  "reactions": {
+    "drag":       { "file": "poodle-happy.apng" },
+    "clickLeft":  { "file": "poodle-happy.apng", "duration": 1800 },
+    "clickRight": { "file": "poodle-notification.apng", "duration": 1800 }
+  },
+
+  "miniMode": { "supported": false }
+}
